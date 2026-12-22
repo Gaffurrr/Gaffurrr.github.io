@@ -14,16 +14,13 @@ Local preview: `python -m http.server` in this folder, then open `http://localho
 
 Every page is a plain file. Change both languages together. When a privacy policy changes, update its "Last updated" date in both languages.
 
-## app-ads.txt (not added yet)
+## app-ads.txt
 
-Add it only with the real AdMob publisher ID. A file that does not list your own ID can restrict ad serving. Create `app-ads.txt` in this folder with the line AdMob shows under *Apps → View all apps → app-ads.txt*:
+`app-ads.txt` in this folder authorises Google to sell the ad space of Kwintet Games apps. It is one line with the AdMob publisher ID.
 
-```
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-```
+After it is deployed:
 
-Then:
-
-1. In Play Console, set *Store settings → Store listing contact details → Website* to `https://gaffurrr.github.io/`. AdMob finds the file through this field.
-2. Link the Play listing to the app in AdMob.
-3. Wait at least 24 hours, then check the app-ads.txt status in AdMob. The file being reachable does not by itself mean it is verified.
+1. Compare `https://gaffurrr.github.io/app-ads.txt` with the line AdMob shows under *Apps → View all apps → app-ads.txt*. They must be identical.
+2. In Play Console, set *Grow users → Store presence → Store settings → Store listing contact details → Website* to `https://gaffurrr.github.io/`. AdMob finds the file through this field.
+3. Once the Play listing is live, link it to the app in AdMob.
+4. Wait at least 24 hours (a new website can take up to 7 days), then check the app-ads.txt status in AdMob. A reachable file does not by itself mean it is verified.
