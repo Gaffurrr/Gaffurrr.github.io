@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gaffurrr.github.io/sitemap.xml
