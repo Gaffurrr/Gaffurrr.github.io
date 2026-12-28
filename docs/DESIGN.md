@@ -1,5 +1,7 @@
 # Design system
 
+**Status:** approved by the owner on 28 December 2026 (phase P11.2A.2, completed). The approval covers the visual design, layout, studio identity, game pages and support pages. Changes to these need the owner's approval.
+
 Everything is in `site/style.css`, starting with the tokens. Change a token rather than a single place.
 
 ## Idea
