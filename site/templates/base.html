@@ -6,6 +6,7 @@
 <title>$title</title>
 <meta name="description" content="$description">
 <meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="$url">
 <link rel="alternate" hreflang="en" href="$urlEn">
 <link rel="alternate" hreflang="tr" href="$urlTr">
@@ -20,29 +21,48 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.png">
 <link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css">
+<style>$css</style>
 </head>
-<body>
+<body$theme>
 <a class="skip" href="#main">$skip</a>
 <header class="masthead">
 <div class="wrap">
 <a class="logo" href="$base/"><img src="/assets/logo.webp" alt="$home" width="462" height="122"></a>
 <nav aria-label="$mainNav">
-<a href="$base/#games">$games</a>
-<a href="$base/#support">$support</a>
-<a class="lang" href="$otherHref" lang="$otherLang" hreflang="$otherLang">$otherName</a>
+$nav
 </nav>
+<a class="lang" href="$otherHref" lang="$otherLang" hreflang="$otherLang">$otherName</a>
 </div>
 </header>
-$subnav
+$gamebar
 <main id="main">
 $body
 </main>
 <footer>
 <div class="wrap">
+<div class="identity">
+<img src="/assets/logo.webp" alt="Kwintet Games" width="462" height="122" loading="lazy">
 <p>$owner</p>
-<p><a href="mailto:kwintetgames@gmail.com">kwintetgames@gmail.com</a></p>
-<p>© 2026 Kwintet Games</p>
+</div>
+<nav aria-labelledby="footer-games">
+<h2 id="footer-games"><a href="$base/#games">$gamesTitle</a></h2>
+<ul>
+$gameLinks
+</ul>
+</nav>
+<nav aria-labelledby="footer-help">
+<h2 id="footer-help">$footerSupport</h2>
+<ul>
+<li><a href="$base/support/">$support</a></li>
+<li><a href="$base/about/">$about</a></li>
+<li><a href="$otherHref" lang="$otherLang" hreflang="$otherLang">$otherName</a></li>
+</ul>
+</nav>
+<div>
+<h2>$footerContact</h2>
+<p>$mail</p>
+</div>
+<p class="copyright">$allRights</p>
 </div>
 </footer>
 </body>

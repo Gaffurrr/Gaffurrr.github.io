@@ -1,33 +1,43 @@
-<section class="band" style="--game:$color">
+<div class="stage">
 <div class="wrap">
-<div>
+<img class="banner" src="/assets/$slug/hero.webp" srcset="/assets/$slug/hero-small.webp 700w, /assets/$slug/hero.webp 1400w" sizes="(min-width: 90rem) 84rem, 94vw" alt="$featureAlt" width="1400" height="438" fetchpriority="high">
+<div class="intro">
 <img class="icon" src="/assets/$slug/icon.webp" alt="" width="256" height="256">
+<div>
 <h1>$name</h1>
 <p class="short">$short</p>
-<p class="status">$status, Android</p>
-$store
+$stores
 </div>
-<img class="art" src="/assets/$slug/feature.webp" alt="$featureAlt" width="1024" height="500">
+<dl>
+<div><dt>$availability</dt><dd class="status $statusKey">$status</dd></div>
+<div><dt>$platform</dt><dd>$platforms</dd></div>
+<div><dt>$genre</dt><dd>$genreName</dd></div>
+<div><dt>$gameLanguages</dt><dd>$languages</dd></div>
+</dl>
 </div>
-</section>
-<section class="block shots-block">
-<h2 class="wrap">$screenshots</h2>
+</div>
+</div>
+<section class="wrap block">
+<h2>$screenshots</h2>
 <ul class="shots" tabindex="0" aria-label="$screenshots">
 $shots
 </ul>
 </section>
-<div class="wrap block split about">
-<div class="prose">
-$about
+<div class="wrap block features-block">
+<div class="lead">
+$lead
 </div>
-<aside>
-<dl>
-<dt>$platform</dt><dd>Android</dd>
-<dt>$availability</dt><dd>$status. $statusNote</dd>
-<dt>$gameLanguages</dt><dd>$languages</dd>
-</dl>
+<div class="features">
+$features
+</div>
+$closing
+</div>
+<section class="wrap">
+<div class="help">
+<div>
 <h2>$helpTitle</h2>
 <p>$gameHelp</p>
-<p class="links"><a href="$base/$slug/support/">$supportFor</a> <a href="$base/$slug/privacy/">$privacyFor</a></p>
-</aside>
 </div>
+<p><a class="button quiet" href="$base/$slug/support/">$supportFor</a> <a class="button quiet" href="$base/$slug/privacy/">$privacyFor</a></p>
+</div>
+</section>

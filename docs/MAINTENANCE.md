@@ -13,10 +13,10 @@ English is at `/`, Turkish at `/tr/`. Every page exists in both, and the languag
 ## Pictures
 
 ```
-python site/images.py <slug> --icon icon.png --feature feature.png --hero scene.png 230 870 --shots en Screenshots/en --shots tr Screenshots/tr --pick 1 2 4 5 6
+python site/images.py <slug> --icon icon.png --feature feature.png --hero scene.png 230 870 --panel gameplay.png 592 978 --shots en Screenshots/en --shots tr Screenshots/tr --pick 1 2 4 5 6
 ```
 
-It writes the icon (256 px), the feature graphic (WebP, and JPEG for link previews), the strip for the home page and five screenshots per language (540 x 960). `--hero` takes a picture without lettering and the first and last row of the strip. Pictures should stay below about 70 KB each. Use approved store pictures and never put the originals into this repository.
+It writes the icon (256 px), the feature graphic (two sizes, and JPEG for link previews), the banner of the game page (two sizes), the gameplay piece for the chevron on the home page and five screenshots per language (540 x 960). `--hero` (3.2 : 1) and `--panel` (2.8 : 1) take a picture and the first and last row to use. Choose rows without words, because both languages share them. Pictures should stay below about 70 KB each. Use approved store pictures and never put the originals into this repository.
 
 ## Privacy policies
 

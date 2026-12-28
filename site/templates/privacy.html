@@ -1,13 +1,19 @@
 <article class="wrap block document">
-<div class="prose">
+<header class="prose">
 $head
-</div>
+</header>
 <nav class="toc" aria-labelledby="toc-title">
 <h2 id="toc-title">$contents</h2>
 <ul>
 $toc
 </ul>
 </nav>
+<details class="toc-small">
+<summary>$contents</summary>
+<ul>
+$toc
+</ul>
+</details>
 <div class="prose">
 $article
 </div>

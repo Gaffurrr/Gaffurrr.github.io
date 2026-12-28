@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Player support | Kwintet Games</title>
+<meta name="description" content="Get help with a Kwintet Games title, report a problem or ask a privacy question.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://gaffurrr.github.io/support/">
+<link rel="alternate" hreflang="en" href="https://gaffurrr.github.io/support/">
+<link rel="alternate" hreflang="tr" href="https://gaffurrr.github.io/tr/support/">
+<link rel="alternate" hreflang="x-default" href="https://gaffurrr.github.io/support/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kwintet Games">
+<meta property="og:title" content="Player support | Kwintet Games">
+<meta property="og:description" content="Get help with a Kwintet Games title, report a problem or ask a privacy question.">
+<meta property="og:url" content="https://gaffurrr.github.io/support/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://gaffurrr.github.io/assets/kwintet-games-logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face { font-family: Archivo; src: url("/assets/archivo.woff2") format("woff2"); font-weight: 400 800; font-stretch: 100% 125%; font-display: swap; } :root { --black: #000; --page: #131316; --surface: #1d1d21; --raised: #2a2a30; --line: #3a3a42; --text: #f3f1ec; --soft: #bdbab3; --red: #d7191c; --red-hover: #ee2f32; --game: #1d1d21; --accent: #f3f1ec; --t-small: .9375rem; --t-body: 1.0625rem; --t-lead: 1.1875rem; --t-h3: 1.25rem; --t-h2: clamp(1.375rem, 1.2rem + .7vw, 1.75rem); --t-h1: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem); --t-hero: clamp(2rem, 1.15rem + 2.6vw, 3.375rem); --s1: .5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2.5rem; --s5: clamp(2.5rem, 5vw, 4rem); --wide: 84rem; --read: 43rem; --gutter: clamp(1.25rem, 4vw, 3rem); --header: 4rem; } *, *::before, *::after { box-sizing: border-box; } html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + var(--s3)); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; } body { margin: 0; display: flex; flex-direction: column; min-height: 100vh; background: var(--page); color: var(--text); font: 400 var(--t-body)/1.6 Archivo, system-ui, sans-serif; overflow-wrap: break-word; } main { flex: 1 0 auto; } img { display: block; max-width: 100%; height: auto; } h1, h2, h3 { margin: 0; line-height: 1.18; font-weight: 700; text-wrap: balance; } h1, h2 { font-stretch: 118%; letter-spacing: -.01em; } h1 { font-size: var(--t-h1); } h2 { font-size: var(--t-h2); } h3 { font-size: var(--t-h3); } p, ul, dl, dd { margin: 0; } p { text-wrap: pretty; } ul { padding: 0; list-style: none; } a { color: inherit; text-decoration: underline; text-decoration-color: var(--red-hover); text-decoration-thickness: 2px; text-underline-offset: .25em; } a:hover { text-decoration-color: currentColor; } :focus-visible { outline: 3px solid var(--text); outline-offset: 3px; } .wrap { width: 100%; max-width: calc(var(--wide) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); } .block { padding-block: var(--s5); } .split { display: grid; gap: var(--s2) var(--s4); } .split p + p, .split.even p { margin-top: var(--s2); } .pagehead { max-width: var(--read); margin-bottom: var(--s4); } .pagehead p { margin-top: var(--s2); font-size: var(--t-lead); color: var(--soft); } .button { display: inline-block; padding: .75rem 1.375rem; background: var(--red); color: #fff; font-weight: 600; line-height: 1.4; text-decoration: none; transition: background-color .15s; } .button:hover { background: #b51215; } .button.quiet { background: var(--raised); color: var(--text); } .button.quiet:hover { background: var(--line); } .status::before { content: ""; display: inline-block; width: .6em; height: .6em; margin: 0 .65em .08em .15em; background: var(--soft); transform: rotate(45deg); } .status.development::before { background: #f2a93b; } .status.testing::before { background: #5cb4ff; } .status.available::before { background: #4fcf7c; } .skip { position: absolute; left: -999rem; z-index: 3; padding: .75rem 1.25rem; background: var(--text); color: #000; } .skip:focus { left: 0; top: 0; } .masthead { background: var(--black); } .masthead .wrap { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--s3); min-height: var(--header); } .logo { flex: none; margin-right: auto; padding-block: .75rem; } .logo img { width: 9.5rem; } .masthead nav { display: flex; gap: clamp(.5rem, 12vw - 1.85rem, 1.75rem); order: 1; width: 100%; overflow-x: auto; } .masthead nav a, .lang { display: flex; align-items: center; min-height: 2.75rem; font-size: var(--t-small); font-weight: 600; white-space: nowrap; text-decoration: none; } .masthead nav a, .gamebar a { color: var(--soft); box-shadow: inset 0 0 0 transparent; } .masthead nav a:hover, .gamebar a:hover { color: var(--text); } .masthead nav a[aria-current] { color: var(--text); box-shadow: inset 0 -3px var(--red); } .masthead nav a:focus-visible, .gamebar a:focus-visible, .shots:focus-visible { outline-offset: -3px; } .lang { padding-inline: .8rem; min-height: 2.25rem; border: 1px solid var(--line); } .lang:hover { border-color: var(--text); } @media (min-width: 48rem) { .masthead { position: sticky; top: 0; z-index: 2; } .masthead .wrap { flex-wrap: nowrap; } .masthead nav { order: 0; width: auto; } .masthead nav a { min-height: var(--header); } } .gamebar { background: var(--surface); border-bottom: 1px solid var(--line); } .gamebar .wrap { display: flex; gap: clamp(1.1rem, 4.5vw, 1.75rem); overflow-x: auto; } .gamebar .game { display: none; align-items: center; gap: .65rem; margin-right: auto; font-weight: 700; } .gamebar img { width: 1.75rem; border-radius: 22%; } .gamebar a { display: flex; align-items: center; min-height: 3rem; font-size: var(--t-small); font-weight: 600; white-space: nowrap; text-decoration: none; } .gamebar a[aria-current] { color: var(--text); box-shadow: inset 0 -3px var(--accent); } @media (min-width: 48rem) { .gamebar .game { display: flex; } } .hero { background: var(--black); overflow: hidden; } .hero .wrap { display: grid; gap: var(--s4); align-items: center; padding-block: var(--s4) var(--s5); } .hero h1 { font-size: var(--t-hero); font-weight: 800; line-height: 1.08; } .hero .message p { max-width: 32rem; margin-block: var(--s3) 1.75rem; font-size: var(--t-lead); color: var(--soft); } .chevron { position: relative; display: grid; gap: 1.6%; width: 100%; max-width: 42rem; } .chevron a { position: relative; display: block; } .chevron a:nth-child(1) { clip-path: polygon(35.7% 0, 100% 0, 64.3% 100%, 0 100%); } .chevron a:nth-child(2) { clip-path: polygon(0 0, 64.3% 0, 100% 100%, 35.7% 100%); } .chevron img { width: 100%; } .chevron a::after { content: ""; position: absolute; inset: 0; } .chevron a:hover::after { background: rgb(255 255 255 / .1); } .chevron a:focus-visible { outline: 0; } .chevron a:focus-visible::after { box-shadow: inset 0 0 0 6px #fff; background: rgb(255 255 255 / .2); } .chevron::after { content: ""; position: absolute; left: 77%; top: 50%; width: 13.5%; aspect-ratio: 1; background: var(--red); transform: translateY(-50%) rotate(45deg); } @media (min-width: 44rem) { .hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); padding-block: var(--s5); } .chevron { justify-self: end; } } @media (prefers-reduced-motion: no-preference) { .chevron a { animation: meet .6s cubic-bezier(.2, .8, .2, 1) backwards; } .chevron a:nth-child(1) { --from: 3rem, -3rem; } .chevron a:nth-child(2) { --from: 3rem, 3rem; } @keyframes meet { from { transform: translate(var(--from)); opacity: 0; } } } @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } } .cards { display: grid; gap: var(--s3); margin-top: var(--s3); } @media (min-width: 44rem) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } } @media (min-width: 72rem) { .cards:has(> :nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); } } .card { position: relative; display: flex; flex-direction: column; background: var(--surface); transition: background-color .15s; } .card:hover { background: var(--raised); } .card .art { width: 100%; aspect-ratio: 1024 / 500; object-fit: cover; } .card .body { display: flex; flex-direction: column; gap: var(--s2); flex: 1; padding: var(--s3); } .card .title { display: flex; align-items: center; gap: var(--s2); } .card .title img { width: 3.5rem; border-radius: 22%; } .card .title p { color: var(--soft); font-size: var(--t-small); } .card h3 a { text-decoration: none; } .card h3 a::after { content: ""; position: absolute; inset: 0; } .card h3 a:focus-visible { outline: 0; } .card h3 a:focus-visible::after { outline: 3px solid var(--text); outline-offset: 3px; } .card .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem var(--s2); margin-top: auto; padding-top: var(--s2); border-top: 1px solid var(--line); font-size: var(--t-small); font-weight: 600; } .card .more { text-decoration: underline; text-decoration-color: var(--red-hover); text-decoration-thickness: 2px; text-underline-offset: .25em; } .studio { background: var(--surface); } .studio .wrap { padding-block: var(--s5); } .studio p, .features p, .features li { color: var(--soft); } .studio a { color: var(--text); font-weight: 600; } .stage { background: var(--game); } .stage .wrap { padding-block: var(--s3) var(--s4); } .banner { width: 100%; aspect-ratio: 1400 / 438; object-fit: cover; } .intro { display: grid; gap: var(--s3); margin-top: var(--s3); } .intro .icon { width: 5rem; border-radius: 22%; } .intro .short { max-width: 36rem; text-wrap: balance; margin-top: .5rem; font-size: var(--t-lead); } .intro .button { margin-top: var(--s3); } .intro dl { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s2) var(--s3); } .intro dt { font-size: var(--t-small); color: rgb(255 255 255 / .78); } .intro dd { font-weight: 600; } @media (max-width: 47.99rem) { .banner { aspect-ratio: 2; } } @media (min-width: 48rem) { .intro { grid-template-columns: auto 1fr; } .intro .icon { width: 6.5rem; } .intro dl { grid-column: 1 / -1; grid-template-columns: repeat(4, auto); justify-content: space-between; } } @media (min-width: 72rem) { .intro { grid-template-columns: auto minmax(0, 1fr) auto; } .intro dl { grid-column: auto; grid-template-columns: repeat(2, auto); gap: var(--s2) var(--s4); align-content: center; } } .shots { display: grid; grid-auto-flow: column; grid-auto-columns: max(min(58vw, 14rem), (100% - 4 * var(--s2)) / 5); gap: var(--s2); margin-top: var(--s3); padding-bottom: var(--s2); overflow-x: auto; scroll-snap-type: x proximity; scrollbar-color: var(--line) transparent; } .shots li { scroll-snap-align: start; } .shots img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; } .features-block { padding-top: 0; } .lead { display: grid; column-gap: var(--s4); } .lead p { max-width: var(--read); } .lead p + p { margin-top: var(--s2); } .lead p:first-child { font-size: var(--t-h3); font-weight: 600; line-height: 1.4; } .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: var(--s4); margin-top: var(--s4); } .features.three { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); margin-top: 0; } .features section { padding-top: var(--s2); border-top: 3px solid var(--accent); } .three section { border-color: var(--red); } .features h2 { font-size: var(--t-h3); margin-bottom: .75rem; } .features li, .prose li, .report li { position: relative; padding-left: 1.25rem; } .features li + li { margin-top: .4rem; } .features li::before, .prose li::before, .report li::before { content: ""; position: absolute; left: .1rem; top: .6em; width: .4rem; height: .4rem; background: var(--accent); transform: rotate(45deg); } @media (min-width: 60rem) { .lead { grid-template-columns: 1fr 1fr; } .lead p:first-child { grid-row: span 9; } .lead p + p { grid-column: 2; } .lead p:nth-child(2) { margin-top: 0; } .features:has(> :nth-child(4):last-child) { grid-template-columns: 1fr 1fr; } } .closing { margin-top: var(--s4); font-size: var(--t-h3); font-weight: 600; } .help { display: grid; gap: var(--s3); align-items: center; margin-bottom: var(--s5); padding: var(--s3); background: var(--surface); } .help div p { margin-top: .35rem; color: var(--soft); } .help > p { display: flex; flex-wrap: wrap; gap: .75rem; } @media (min-width: 60rem) { .help { grid-template-columns: 1fr auto; } .split { grid-template-columns: 1fr 1.25fr; } .split.even { grid-template-columns: 1fr 1fr; } } .help-layout { display: grid; gap: var(--s4); align-items: start; } .help-layout > * { min-width: 0; } .report { padding: var(--s3); background: var(--surface); } .report h2, .choose + h2 { font-size: var(--t-h3); } .report p, .report ul { margin-top: .75rem; } .report li + li { margin-top: .35rem; } .report .fine { padding-top: .75rem; border-top: 1px solid var(--line); color: var(--soft); font-size: var(--t-small); } .choose { margin: var(--s2) 0 var(--s4); border-top: 1px solid var(--line); } .choose li { display: grid; grid-template-columns: 3.5rem 1fr; gap: .25rem var(--s2); align-items: center; padding-block: var(--s2); border-bottom: 1px solid var(--line); } .choose img { grid-row: span 3; align-self: start; border-radius: 22%; } .choose + h2 { margin-bottom: .5rem; } @media (min-width: 40rem) { .choose li { grid-template-columns: 3.5rem 1fr auto auto; column-gap: var(--s3); } .choose img { grid-row: auto; } } @media (min-width: 64rem) { .help-layout { grid-template-columns: minmax(0, var(--read)) minmax(20rem, 1fr); gap: var(--s4) clamp(2.5rem, 6vw, 6rem); } .report { position: sticky; top: calc(var(--header) + var(--s3)); } } .prose { max-width: var(--read); } .prose p, .prose ul { margin-top: var(--s2); } .prose > :first-child { margin-top: 0; } .prose h2 { margin-top: 2.75rem; font-size: 1.375rem; } .prose h3 { margin-top: 1.75rem; font-size: 1.0938rem; } .prose h3 + p { margin-top: .35rem; } .prose li + li { margin-top: .5rem; } .prose .dates { color: var(--soft); font-size: var(--t-small); } .prose > .note:first-child { margin-top: 0; } .prose .note:not(:first-child) { margin-top: var(--s3); } .prose .note { padding: var(--s3); background: var(--surface); } .prose .note > :first-child { margin-top: 0; } .faq h3 + p { color: var(--soft); } code { font-size: .92em; overflow-wrap: anywhere; } .document { display: grid; gap: var(--s3) clamp(2.5rem, 6vw, 6rem); } .toc { display: none; font-size: var(--t-small); } .toc h2 { font-size: var(--t-body); margin-bottom: .5rem; } .toc a, .toc-small a { display: block; padding-block: .35rem; color: var(--soft); text-decoration: none; } .toc a:hover, .toc-small a:hover { color: var(--text); text-decoration: underline; text-decoration-color: var(--accent); } .toc-small { background: var(--surface); } .toc-small summary { padding: .85rem var(--s2); font-weight: 600; cursor: pointer; } .toc-small ul { padding: 0 var(--s2) var(--s2); } @media (min-width: 64rem) { .document { grid-template-columns: 17rem minmax(0, var(--read)); grid-template-rows: auto 1fr; } .document > .prose { grid-column: 2; } .toc { display: block; grid-area: 1 / 1 / span 2; align-self: start; position: sticky; top: calc(var(--header) + var(--s3)); max-height: calc(100vh - var(--header) - 3rem); overflow-y: auto; } .toc-small { display: none; } } footer { background: var(--black); color: var(--soft); font-size: var(--t-small); } footer .wrap { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s4) var(--s3); padding-block: var(--s4) var(--s3); } footer .identity, footer .identity + nav + nav + div { grid-column: 1 / -1; } footer .identity img { width: 9.5rem; margin-bottom: var(--s2); } footer .identity p { max-width: 26rem; } footer h2 { margin-bottom: .5rem; font-size: var(--t-small); font-stretch: 100%; letter-spacing: 0; color: var(--text); } footer h2 a, footer li a { text-decoration: none; } footer li a { display: inline-block; padding-block: .3rem; } footer a:hover { color: var(--text); text-decoration: underline; } footer .copyright { grid-column: 1 / -1; padding-top: var(--s3); border-top: 1px solid var(--line); } @media (min-width: 60rem) { footer .wrap { grid-template-columns: 2fr 1fr 1fr 1.25fr; } footer .identity, footer .identity + nav + nav + div { grid-column: auto; } } @media print { .masthead, .gamebar, .toc, .toc-small, footer { display: none; } body { background: #fff; color: #000; } }</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+<div class="wrap">
+<a class="logo" href="/"><img src="/assets/logo.webp" alt="Kwintet Games home page" width="462" height="122"></a>
+<nav aria-label="Main">
+<a href="/">Home</a>
+<a href="/#games">Games</a>
+<a href="/about/">About</a>
+<a href="/support/" aria-current=page>Support</a>
+</nav>
+<a class="lang" href="/tr/support/" lang="tr" hreflang="tr">Türkçe</a>
+</div>
+</header>
+
+<main id="main">
+<div class="wrap block">
+<header class="pagehead">
+<h1>Player support</h1>
+<p>Choose your game for answers about purchases, progress and technical problems.</p>
+</header>
+<div class="help-layout">
+<section>
+<h2>Choose a game</h2>
+<ul class="choose">
+<li>
+<img src="/assets/hinge-courier/icon.webp" alt="" width="256" height="256">
+<h3>Hinge Courier</h3>
+<p><a href="/hinge-courier/support/">Hinge Courier support</a></p>
+<p><a href="/hinge-courier/privacy/">Hinge Courier privacy policy</a></p>
+</li>
+
+<li>
+<img src="/assets/valve-budget/icon.webp" alt="" width="256" height="256">
+<h3>Valve Budget</h3>
+<p><a href="/valve-budget/support/">Valve Budget support</a></p>
+<p><a href="/valve-budget/privacy/">Valve Budget privacy policy</a></p>
+</li>
+
+</ul>
+<h2>Contact</h2>
+<p>For everything else, write to us in English or Turkish. <a href="mailto:kwintetgames@gmail.com">kwintetgames@gmail.com</a></p>
+</section>
+<section class="report">
+<h2>Report a problem</h2>
+<p>Write to us at <a href="mailto:kwintetgames@gmail.com">kwintetgames@gmail.com</a>. You can write in English or Turkish.</p>
+<p>These details help us to find the cause:</p>
+<ul>
+<li>game version, Android version and phone or tablet model</li>
+<li>the world and level, if it happened in one</li>
+<li>what happened, and what you expected instead</li>
+<li>the steps that lead to it, if you can repeat it</li>
+<li>a screenshot, if it shows the problem</li>
+</ul>
+<p class="fine">Please never send passwords, card or bank details, your Google account sign-in, complete purchase receipts or your advertising ID. For a question about a purchase, the Google Play order number is enough. Children should ask a parent or guardian to write for them.</p>
+</section>
+
+</div>
+</div>
+
+</main>
+<footer>
+<div class="wrap">
+<div class="identity">
+<img src="/assets/logo.webp" alt="Kwintet Games" width="462" height="122" loading="lazy">
+<p>Kwintet Games is the brand under which Ahmet Turan Tanrıkulu develops and publishes games. It is not a registered company.</p>
+</div>
+<nav aria-labelledby="footer-games">
+<h2 id="footer-games"><a href="/#games">Games</a></h2>
+<ul>
+<li><a href="/hinge-courier/">Hinge Courier</a></li>
+<li><a href="/valve-budget/">Valve Budget</a></li>
+</ul>
+</nav>
+<nav aria-labelledby="footer-help">
+<h2 id="footer-help">Help</h2>
+<ul>
+<li><a href="/support/">Support</a></li>
+<li><a href="/about/">About</a></li>
+<li><a href="/tr/support/" lang="tr" hreflang="tr">Türkçe</a></li>
+</ul>
+</nav>
+<div>
+<h2>Contact</h2>
+<p><a href="mailto:kwintetgames@gmail.com">kwintetgames@gmail.com</a></p>
+</div>
+<p class="copyright">© 2026 Kwintet Games</p>
+</div>
+</footer>
+</body>
+</html>

@@ -2,11 +2,20 @@
   {
     "slug": "hinge-courier",
     "name": "Hinge Courier",
+    "kind": "games",
     "status": "development",
-    "storeUrl": null,
-    "color": "#17604a",
-    "languages": ["en", "tr"],
+    "stores": [],
+    "platforms": [
+      "Android"
+    ],
+    "color": "#124a3a",
+    "accent": "#f7b733",
+    "languages": [
+      "en",
+      "tr"
+    ],
     "en": {
+      "genre": "Puzzle",
       "short": "Rotate bridges, time every move and guide vehicles through 100 delivery puzzles",
       "featureAlt": "A yellow van crosses a turning bridge on its way to a garage with a red roof",
       "shots": [
@@ -18,6 +27,7 @@
       ]
     },
     "tr": {
+      "genre": "Bulmaca",
       "short": "Köprüleri döndür, doğru anı yakala ve 100 teslimat bulmacasını çöz",
       "featureAlt": "Sarı bir kargo aracı, kırmızı çatılı garaja giderken dönen bir köprüden geçiyor",
       "shots": [
@@ -32,11 +42,20 @@
   {
     "slug": "valve-budget",
     "name": "Valve Budget",
+    "kind": "games",
     "status": "testing",
-    "storeUrl": null,
-    "color": "#1b4a94",
-    "languages": ["en", "tr"],
+    "stores": [],
+    "platforms": [
+      "Android"
+    ],
+    "color": "#163a75",
+    "accent": "#7cc7ff",
+    "languages": [
+      "en",
+      "tr"
+    ],
     "en": {
+      "genre": "Puzzle",
       "short": "Open valves, plan every release and fill each tank without spilling a drop.",
       "featureAlt": "A water drop with a golden valve in front of pipes that run through eight colourful worlds",
       "shots": [
@@ -48,6 +67,7 @@
       ]
     },
     "tr": {
+      "genre": "Bulmaca",
       "short": "Vanaları çevir, her aktarımı planla ve tek damla dökmeden tüm tankları doldur.",
       "featureAlt": "Sekiz renkli dünyadan geçen boruların önünde altın vanalı bir su damlası",
       "shots": [

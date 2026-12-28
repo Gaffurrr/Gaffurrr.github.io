@@ -1,13 +1,17 @@
 <article class="card">
-<img class="art" src="/assets/$slug/feature.webp" alt="$featureAlt" width="1024" height="500" loading="lazy">
-<div class="name">
+<img class="art" src="/assets/$slug/feature.webp" srcset="/assets/$slug/feature-small.webp 640w, /assets/$slug/feature.webp 1024w" sizes="(min-width: 48rem) 46vw, 92vw" alt="$featureAlt" width="1024" height="500" loading="lazy">
+<div class="body">
+<div class="title">
 <img src="/assets/$slug/icon.webp" alt="" width="256" height="256" loading="lazy">
 <div>
 <h3><a href="$base/$slug/">$name</a></h3>
-<p class="status">$status, Android</p>
+<p>$genreName, $platforms</p>
 </div>
 </div>
 <p>$short</p>
-$store
-<p class="links"><a href="$base/$slug/">$moreAbout</a></p>
+<div class="foot">
+<p class="status $statusKey">$status</p>
+<span class="more" aria-hidden="true">$view</span>
+</div>
+</div>
 </article>
