@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /site/
+Disallow: /docs/
 Sitemap: https://gaffurrr.github.io/sitemap.xml

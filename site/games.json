@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "hinge-courier",
+    "name": "Hinge Courier",
+    "status": "development",
+    "storeUrl": null,
+    "color": "#17604a",
+    "languages": ["en", "tr"],
+    "en": {
+      "short": "Rotate bridges, time every move and guide vehicles through 100 delivery puzzles",
+      "featureAlt": "A yellow van crosses a turning bridge on its way to a garage with a red roof",
+      "shots": [
+        "A truck on a rotating bridge and a carrier bridge below it, with a delivery arriving at a garage",
+        "A bridge launches a yellow car across a canyon gap",
+        "Gameplay from Green Valley, Cargo Harbor, Canyon Routes, Midnight City and Alpine Crossing",
+        "Cars crossing two bridges at once in a city at night",
+        "Level selection of the Canyon Routes world with stars"
+      ]
+    },
+    "tr": {
+      "short": "Köprüleri döndür, doğru anı yakala ve 100 teslimat bulmacasını çöz",
+      "featureAlt": "Sarı bir kargo aracı, kırmızı çatılı garaja giderken dönen bir köprüden geçiyor",
+      "shots": [
+        "Dönen köprüde bir kamyon, altında taşıyıcı köprü ve garaja ulaşan bir teslimat",
+        "Köprünün kanyon boşluğu üzerinden fırlattığı sarı araç",
+        "Yeşil Vadiler, Yük Limanı, Kanyon Geçitleri, Gece Şehri ve Alp Geçitleri'nden oyun görüntüleri",
+        "Gece şehrinde aynı anda iki köprüden geçen araçlar",
+        "Kanyon Geçitleri dünyasının yıldızlı bölüm seçimi"
+      ]
+    }
+  },
+  {
+    "slug": "valve-budget",
+    "name": "Valve Budget",
+    "status": "testing",
+    "storeUrl": null,
+    "color": "#1b4a94",
+    "languages": ["en", "tr"],
+    "en": {
+      "short": "Open valves, plan every release and fill each tank without spilling a drop.",
+      "featureAlt": "A water drop with a golden valve in front of pipes that run through eight colourful worlds",
+      "shots": [
+        "Water flows from the source through pipes and valves into four tanks",
+        "A puzzle in the Haunted Village, before the next release",
+        "Turning junctions and a pressure valve in the Clockwork Workshop",
+        "World selection with the worlds of the game",
+        "Mixing liquids in exact amounts in the Toxic Laboratory"
+      ]
+    },
+    "tr": {
+      "short": "Vanaları çevir, her aktarımı planla ve tek damla dökmeden tüm tankları doldur.",
+      "featureAlt": "Sekiz renkli dünyadan geçen boruların önünde altın vanalı bir su damlası",
+      "shots": [
+        "Su, kaynaktan borular ve vanalar üzerinden dört tanka akıyor",
+        "Perili Köy'de bir sonraki aktarımdan önce bir bulmaca",
+        "Çark Atölyesi'nde dönen bağlantılar ve basınç vanası",
+        "Oyundaki dünyaların seçim ekranı",
+        "Zehirli Laboratuvar'da sıvıları tam ölçüsünde karıştırma"
+      ]
+    }
+  }
+]
